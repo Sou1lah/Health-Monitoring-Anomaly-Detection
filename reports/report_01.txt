@@ -1,0 +1,384 @@
+
+╭────────────────────────────────────────────────────── [REPORT] ──────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│  GENERATING DATASET REPORT                                                                                           │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│  BASIC INFORMATION                                                                                                   │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric               ┃ Value                          ┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ File Name            │ dataset/five vital signs of    │
+│                      │ normal people.csv              │
+│ Generated            │ 2026-01-06 13:28:12            │
+│ Total Rows           │ 102                            │
+│ Total Columns        │ 46                             │
+│ File Size            │ 17.46 KB                       │
+└──────────────────────┴────────────────────────────────┘
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│  COLUMN INFORMATION                                                                                                  │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                            Dataset Columns                             
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃ Column Name          ┃ Data Type       ┃ Non-Null     ┃ Missing      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ Subject ID           │ int64           │ 102          │ 0            │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 1   │                 │              │              │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 2   │                 │              │              │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 3   │                 │              │              │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 4   │                 │              │              │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 5   │                 │              │              │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 6   │                 │              │              │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 7   │                 │              │              │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 8   │                 │              │              │
+│ Diastolic blood      │ int64           │ 102          │ 0            │
+│ pressure reading 9   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 1   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 2   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 3   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 4   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 5   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 6   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 7   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 8   │                 │              │              │
+│ Systolic blood       │ int64           │ 102          │ 0            │
+│ pressure reading 9   │                 │              │              │
+│ Heart rate reading 1 │ int64           │ 102          │ 0            │
+│ Heart rate reading 2 │ int64           │ 102          │ 0            │
+│ Heart rate reading 3 │ int64           │ 102          │ 0            │
+│ Heart rate reading 4 │ int64           │ 102          │ 0            │
+│ Heart rate reading 5 │ int64           │ 102          │ 0            │
+│ Heart rate reading 6 │ int64           │ 102          │ 0            │
+│ Heart rate reading 7 │ int64           │ 102          │ 0            │
+│ Heart rate reading 8 │ int64           │ 102          │ 0            │
+│ Heart rate reading 9 │ int64           │ 102          │ 0            │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 1            │                 │              │              │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 2            │                 │              │              │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 3            │                 │              │              │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 4            │                 │              │              │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 5            │                 │              │              │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 6            │                 │              │              │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 7            │                 │              │              │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 8            │                 │              │              │
+│ Oxygen saturation    │ int64           │ 102          │ 0            │
+│ reading 9            │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 1                    │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 2                    │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 3                    │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 4                    │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 5                    │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 6                    │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 7                    │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 8                    │                 │              │              │
+│ Temperature reading  │ float64         │ 102          │ 0            │
+│ 9                    │                 │              │              │
+└──────────────────────┴─────────────────┴──────────────┴──────────────┘
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│  MISSING VALUES SUMMARY                                                                                              │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric               ┃ Value                          ┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Total Missing Values │ 0                              │
+│ Percentage Missing   │ 0.00%                          │
+└──────────────────────┴────────────────────────────────┘
+No missing values detected!
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│  DATA TYPES DISTRIBUTION                                                                                             │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Data Type            ┃ Count           ┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ int64                │ 37              │
+│ float64              │ 9               │
+└──────────────────────┴─────────────────┘
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│  UNIQUE VALUES PER COLUMN                                                                                            │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Column Name               ┃ Unique Values      ┃ Cardinality     ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ Subject ID                │ 102                │ 100.0%          │
+│ Diastolic blood pressure  │ 23                 │ 22.5%           │
+│ reading 1                 │                    │                 │
+│ Diastolic blood pressure  │ 24                 │ 23.5%           │
+│ reading 2                 │                    │                 │
+│ Diastolic blood pressure  │ 24                 │ 23.5%           │
+│ reading 3                 │                    │                 │
+│ Diastolic blood pressure  │ 24                 │ 23.5%           │
+│ reading 4                 │                    │                 │
+│ Diastolic blood pressure  │ 22                 │ 21.6%           │
+│ reading 5                 │                    │                 │
+│ Diastolic blood pressure  │ 25                 │ 24.5%           │
+│ reading 6                 │                    │                 │
+│ Diastolic blood pressure  │ 23                 │ 22.5%           │
+│ reading 7                 │                    │                 │
+│ Diastolic blood pressure  │ 23                 │ 22.5%           │
+│ reading 8                 │                    │                 │
+│ Diastolic blood pressure  │ 22                 │ 21.6%           │
+│ reading 9                 │                    │                 │
+│ Systolic blood pressure   │ 32                 │ 31.4%           │
+│ reading 1                 │                    │                 │
+│ Systolic blood pressure   │ 32                 │ 31.4%           │
+│ reading 2                 │                    │                 │
+│ Systolic blood pressure   │ 31                 │ 30.4%           │
+│ reading 3                 │                    │                 │
+│ Systolic blood pressure   │ 32                 │ 31.4%           │
+│ reading 4                 │                    │                 │
+│ Systolic blood pressure   │ 31                 │ 30.4%           │
+│ reading 5                 │                    │                 │
+│ Systolic blood pressure   │ 32                 │ 31.4%           │
+│ reading 6                 │                    │                 │
+│ Systolic blood pressure   │ 32                 │ 31.4%           │
+│ reading 7                 │                    │                 │
+│ Systolic blood pressure   │ 31                 │ 30.4%           │
+│ reading 8                 │                    │                 │
+│ Systolic blood pressure   │ 32                 │ 31.4%           │
+│ reading 9                 │                    │                 │
+│ Heart rate reading 1      │ 34                 │ 33.3%           │
+│ Heart rate reading 2      │ 38                 │ 37.3%           │
+│ Heart rate reading 3      │ 37                 │ 36.3%           │
+│ Heart rate reading 4      │ 38                 │ 37.3%           │
+│ Heart rate reading 5      │ 35                 │ 34.3%           │
+│ Heart rate reading 6      │ 39                 │ 38.2%           │
+│ Heart rate reading 7      │ 38                 │ 37.3%           │
+│ Heart rate reading 8      │ 36                 │ 35.3%           │
+│ Heart rate reading 9      │ 37                 │ 36.3%           │
+│ Oxygen saturation reading │ 9                  │ 8.8%            │
+│ 1                         │                    │                 │
+│ Oxygen saturation reading │ 8                  │ 7.8%            │
+│ 2                         │                    │                 │
+│ Oxygen saturation reading │ 7                  │ 6.9%            │
+│ 3                         │                    │                 │
+│ Oxygen saturation reading │ 8                  │ 7.8%            │
+│ 4                         │                    │                 │
+│ Oxygen saturation reading │ 8                  │ 7.8%            │
+│ 5                         │                    │                 │
+│ Oxygen saturation reading │ 9                  │ 8.8%            │
+│ 6                         │                    │                 │
+│ Oxygen saturation reading │ 9                  │ 8.8%            │
+│ 7                         │                    │                 │
+│ Oxygen saturation reading │ 8                  │ 7.8%            │
+│ 8                         │                    │                 │
+│ Oxygen saturation reading │ 8                  │ 7.8%            │
+│ 9                         │                    │                 │
+│ Temperature reading 1     │ 42                 │ 41.2%           │
+│ Temperature reading 2     │ 40                 │ 39.2%           │
+│ Temperature reading 3     │ 40                 │ 39.2%           │
+│ Temperature reading 4     │ 39                 │ 38.2%           │
+│ Temperature reading 5     │ 39                 │ 38.2%           │
+│ Temperature reading 6     │ 34                 │ 33.3%           │
+│ Temperature reading 7     │ 41                 │ 40.2%           │
+│ Temperature reading 8     │ 41                 │ 40.2%           │
+│ Temperature reading 9     │ 38                 │ 37.3%           │
+└───────────────────────────┴────────────────────┴─────────────────┘
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│  NUMERIC COLUMNS STATISTICS                                                                                          │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+┏━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃ Column             ┃ Mean         ┃ Median       ┃ Std Dev      ┃ Min          ┃ Max          ┃
+┡━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│ Subject ID         │ 51.50        │ 51.50        │ 29.59        │ 1.00         │ 102.00       │
+│ Diastolic blood    │ 70.11        │ 70.50        │ 6.23         │ 60.00        │ 82.00        │
+│ pressure reading 1 │              │              │              │              │              │
+│ Diastolic blood    │ 69.96        │ 70.00        │ 6.41         │ 59.00        │ 83.00        │
+│ pressure reading 2 │              │              │              │              │              │
+│ Diastolic blood    │ 69.84        │ 69.00        │ 6.34         │ 58.00        │ 82.00        │
+│ pressure reading 3 │              │              │              │              │              │
+│ Diastolic blood    │ 70.04        │ 70.00        │ 6.34         │ 58.00        │ 81.00        │
+│ pressure reading 4 │              │              │              │              │              │
+│ Diastolic blood    │ 70.00        │ 70.50        │ 6.15         │ 60.00        │ 81.00        │
+│ pressure reading 5 │              │              │              │              │              │
+│ Diastolic blood    │ 70.03        │ 69.50        │ 6.48         │ 59.00        │ 83.00        │
+│ pressure reading 6 │              │              │              │              │              │
+│ Diastolic blood    │ 69.76        │ 70.50        │ 6.32         │ 59.00        │ 81.00        │
+│ pressure reading 7 │              │              │              │              │              │
+│ Diastolic blood    │ 69.91        │ 70.50        │ 6.21         │ 59.00        │ 81.00        │
+│ pressure reading 8 │              │              │              │              │              │
+│ Diastolic blood    │ 69.84        │ 69.00        │ 6.41         │ 59.00        │ 83.00        │
+│ pressure reading 9 │              │              │              │              │              │
+│ Systolic blood     │ 105.99       │ 106.00       │ 8.79         │ 89.00        │ 121.00       │
+│ pressure reading 1 │              │              │              │              │              │
+│ Systolic blood     │ 105.75       │ 107.00       │ 8.80         │ 89.00        │ 122.00       │
+│ pressure reading 2 │              │              │              │              │              │
+│ Systolic blood     │ 105.71       │ 106.50       │ 9.09         │ 88.00        │ 121.00       │
+│ pressure reading 3 │              │              │              │              │              │
+│ Systolic blood     │ 105.80       │ 106.00       │ 8.64         │ 90.00        │ 121.00       │
+│ pressure reading 4 │              │              │              │              │              │
+│ Systolic blood     │ 105.62       │ 106.50       │ 8.86         │ 90.00        │ 120.00       │
+│ pressure reading 5 │              │              │              │              │              │
+│ Systolic blood     │ 105.62       │ 106.00       │ 9.00         │ 89.00        │ 121.00       │
+│ pressure reading 6 │              │              │              │              │              │
+│ Systolic blood     │ 105.38       │ 106.50       │ 8.89         │ 88.00        │ 122.00       │
+│ pressure reading 7 │              │              │              │              │              │
+│ Systolic blood     │ 105.57       │ 106.00       │ 8.63         │ 89.00        │ 120.00       │
+│ pressure reading 8 │              │              │              │              │              │
+│ Systolic blood     │ 106.02       │ 107.00       │ 8.93         │ 89.00        │ 122.00       │
+│ pressure reading 9 │              │              │              │              │              │
+│ Heart rate reading │ 82.24        │ 81.00        │ 10.66        │ 63.00        │ 102.00       │
+│ 1                  │              │              │              │              │              │
+│ Heart rate reading │ 82.22        │ 81.50        │ 10.92        │ 64.00        │ 102.00       │
+│ 2                  │              │              │              │              │              │
+│ Heart rate reading │ 82.33        │ 81.50        │ 10.84        │ 64.00        │ 102.00       │
+│ 3                  │              │              │              │              │              │
+│ Heart rate reading │ 82.14        │ 81.50        │ 10.77        │ 64.00        │ 102.00       │
+│ 4                  │              │              │              │              │              │
+│ Heart rate reading │ 81.81        │ 81.00        │ 10.92        │ 65.00        │ 102.00       │
+│ 5                  │              │              │              │              │              │
+│ Heart rate reading │ 81.92        │ 81.50        │ 10.96        │ 63.00        │ 102.00       │
+│ 6                  │              │              │              │              │              │
+│ Heart rate reading │ 81.93        │ 81.50        │ 10.92        │ 64.00        │ 102.00       │
+│ 7                  │              │              │              │              │              │
+│ Heart rate reading │ 82.33        │ 81.50        │ 10.91        │ 65.00        │ 103.00       │
+│ 8                  │              │              │              │              │              │
+│ Heart rate reading │ 82.29        │ 81.50        │ 10.73        │ 66.00        │ 102.00       │
+│ 9                  │              │              │              │              │              │
+│ Oxygen saturation  │ 97.40        │ 98.00        │ 1.62         │ 93.00        │ 102.00       │
+│ reading 1          │              │              │              │              │              │
+│ Oxygen saturation  │ 97.43        │ 97.50        │ 1.66         │ 93.00        │ 100.00       │
+│ reading 2          │              │              │              │              │              │
+│ Oxygen saturation  │ 97.66        │ 98.00        │ 1.60         │ 94.00        │ 100.00       │
+│ reading 3          │              │              │              │              │              │
+│ Oxygen saturation  │ 97.60        │ 98.00        │ 1.69         │ 93.00        │ 100.00       │
+│ reading 4          │              │              │              │              │              │
+│ Oxygen saturation  │ 97.55        │ 97.00        │ 1.64         │ 94.00        │ 101.00       │
+│ reading 5          │              │              │              │              │              │
+│ Oxygen saturation  │ 97.53        │ 98.00        │ 1.71         │ 93.00        │ 101.00       │
+│ reading 6          │              │              │              │              │              │
+│ Oxygen saturation  │ 97.43        │ 98.00        │ 1.89         │ 93.00        │ 101.00       │
+│ reading 7          │              │              │              │              │              │
+│ Oxygen saturation  │ 97.10        │ 97.00        │ 1.80         │ 93.00        │ 100.00       │
+│ reading 8          │              │              │              │              │              │
+│ Oxygen saturation  │ 97.35        │ 98.00        │ 1.81         │ 93.00        │ 100.00       │
+│ reading 9          │              │              │              │              │              │
+│ Temperature        │ 36.20        │ 36.35        │ 1.16         │ 33.40        │ 39.00        │
+│ reading 1          │              │              │              │              │              │
+│ Temperature        │ 36.07        │ 36.00        │ 1.15         │ 33.70        │ 39.00        │
+│ reading 2          │              │              │              │              │              │
+│ Temperature        │ 36.17        │ 36.15        │ 1.09         │ 33.50        │ 38.60        │
+│ reading 3          │              │              │              │              │              │
+│ Temperature        │ 36.13        │ 36.10        │ 1.09         │ 33.10        │ 38.70        │
+│ reading 4          │              │              │              │              │              │
+│ Temperature        │ 35.99        │ 36.00        │ 1.11         │ 33.70        │ 38.90        │
+│ reading 5          │              │              │              │              │              │
+│ Temperature        │ 35.95        │ 35.95        │ 0.94         │ 33.50        │ 38.20        │
+│ reading 6          │              │              │              │              │              │
+│ Temperature        │ 36.02        │ 36.10        │ 1.19         │ 33.10        │ 38.60        │
+│ reading 7          │              │              │              │              │              │
+│ Temperature        │ 36.22        │ 36.15        │ 1.10         │ 33.90        │ 39.00        │
+│ reading 8          │              │              │              │              │              │
+│ Temperature        │ 36.17        │ 36.20        │ 1.01         │ 33.40        │ 38.70        │
+│ reading 9          │              │              │              │              │              │
+└────────────────────┴──────────────┴──────────────┴──────────────┴──────────────┴──────────────┘
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                                                      │
+│  RECOMMENDATIONS & SUGGESTIONS                                                                                       │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+1. MISSING VALUES
+   • No missing values detected!
+
+2. 📏 DATA SCALING & NORMALIZATION
+   • Different scales detected
+   • Recommended methods:
+     - StandardScaler (normally distributed data)
+     - MinMaxScaler (bounded 0-1 range)
+     - RobustScaler (with outliers)
+
+3. OUTLIER DETECTION
+   • Outliers detected:
+     - Oxygen saturation reading 1: 1 outliers (0.98%)
+     - Oxygen saturation reading 4: 1 outliers (0.98%)
+     - Temperature reading 4: 1 outliers (0.98%)
+     - Temperature reading 5: 4 outliers (3.92%)
+     - Temperature reading 6: 2 outliers (1.96%)
+     - Temperature reading 9: 1 outliers (0.98%)
+   • Handling options:
+     - Remove (if < 5% of data)
+     - Use robust scaling
+     - Apply transformations (log, sqrt)
+
+4. DUPLICATE ROWS
+   • No duplicate rows detected
+
+5. CLASS BALANCE (if applicable)
+   • Analyzing 'Oxygen saturation reading 1' (potential target):
+     - Value 98: 34 samples (33.33%)
+     - Value 97: 16 samples (15.69%)
+     - Value 99: 15 samples (14.71%)
+     - Value 96: 14 samples (13.73%)
+     - Value 95: 11 samples (10.78%)
+     - Value 100: 7 samples (6.86%)
+     - Value 94: 3 samples (2.94%)
+     - Value 102: 1 samples (0.98%)
+     - Value 93: 1 samples (0.98%)
+   • Class imbalance detected!
+     - Consider SMOTE or class weights
+
+5.5. CATEGORICAL ENCODING RECOMMENDATIONS
+   • No categorical columns detected
+
+6. GENERAL RECOMMENDATIONS
+   • Perform exploratory data analysis (EDA)
+   • Convert data types if necessary
+   • Handle categorical variables (encoding)
+   • Engineer new features if needed
+   • Split into train/test/validation sets
+   • Perform feature selection
+   • Validate model with cross-validation
+
+================================================================================
+
